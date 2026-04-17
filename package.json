@@ -1,11 +1,11 @@
 {
-  "name": "@exileum/meta-mcp",
+  "name": "@iflow-mcp/exileum-meta-mcp",
   "version": "3.9.0",
   "mcpName": "io.github.exileum/meta",
   "description": "Enables AI assistants to manage Instagram and Threads accounts — publish content, handle comments, view insights, search hashtags, and manage DMs through the Meta Graph API",
   "type": "module",
   "bin": {
-    "meta-mcp": "dist/index.js"
+    "iflow-mcp_exileum-meta-mcp": "dist/index.js"
   },
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
