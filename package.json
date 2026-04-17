@@ -51,7 +51,6 @@
     "url": "https://github.com/exileum/meta-mcp/issues"
   },
   "publishConfig": {
-    "provenance": true,
     "access": "public"
   },
   "dependencies": {
